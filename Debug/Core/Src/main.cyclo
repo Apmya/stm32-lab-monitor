@@ -1,0 +1,7 @@
+../Core/Src/main.c:92:7:Data_deal	1
+../Core/Src/main.c:120:7:Display_All	3
+../Core/Src/main.c:163:7:Alarm_Check	6
+../Core/Src/main.c:190:7:Bluetooth_Send	4
+../Core/Src/main.c:206:5:main	1
+../Core/Src/main.c:267:6:SystemClock_Config	4
+../Core/Src/main.c:317:6:Error_Handler	1
